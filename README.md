@@ -7,7 +7,7 @@ I built this project to turn the hydrogen atom from something I had mostly seen 
 ## Demo
 
 <p align="center">
-  <a href="https://github.com/parniayzdin/Hydrogen-Atom-Explorer/raw/refs/heads/main/assets/hydrogen-atom-explorer-demo.mp4"><strong>Watch the narrated demo (2:51, MP4)</strong></a>
+  <a href="https://github.com/parniayzdin/Hydrogen-Atom-Explorer/raw/refs/heads/main/assets/hydrogen-atom-explorer-demo.mp4"><strong>Watch the narrated demo (2:57, MP4)</strong></a>
 </p>
 
 <p align="center">
